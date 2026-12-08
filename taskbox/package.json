@@ -49,7 +49,7 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
     "vite": "^7.3.7",
-    "vitest": "^4.0.16"
+    "vitest": "^4.1.11"
   },
   "resolutions": {
     "jackspeak": "2.1.1"
