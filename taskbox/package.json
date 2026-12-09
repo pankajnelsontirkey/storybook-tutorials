@@ -1,64 +1,64 @@
 {
-	"name": "intro-storybook-react-template",
-	"version": "0.2.0",
-	"description": "Starter template to get up and running quickly with React and Storybook",
-	"author": "Chromatic <https://chromatic.com/>",
-	"type": "module",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/chromaui/intro-storybook-react-template"
-	},
-	"bugs": {
-		"url": "https://github.com/chromaui/intro-storybook-react-template/issues"
-	},
-	"license": "MIT",
-	"private": true,
-	"dependencies": {
-		"react": "^19.2.0",
-		"react-dom": "^19.2.0"
-	},
-	"scripts": {
-		"dev": "vite",
-		"build": "vite build",
-		"preview": "vite preview",
-		"storybook": "storybook dev -p 6006",
-		"build-storybook": "storybook build",
-		"init-msw": "msw init public/"
-	},
-	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
-		"@chromatic-com/storybook": "^5.6.1",
-		"@eslint/js": "^9.39.1",
-		"@storybook/addon-docs": "^11.0.3",
-		"@storybook/addon-vitest": "^11.0.3",
-		"@storybook/react-vite": "^11.0.3",
-		"@types/node": "^24.10.1",
-		"@types/react": "^19.2.5",
-		"@types/react-dom": "^19.2.3",
-		"@vitejs/plugin-react": "^5.1.1",
-		"@vitest/browser-playwright": "^4.0.16",
-		"@vitest/coverage-v8": "^4.0.16",
-		"eslint": "^10.16.0",
-		"eslint-plugin-react-hooks": "^7.0.1",
-		"eslint-plugin-react-refresh": "^0.4.24",
-		"eslint-plugin-storybook": "^11.0.3",
-		"globals": "^16.5.0",
-		"msw": "^2.12.7",
-		"msw-storybook-addon": "^2.0.7",
-		"playwright": "^1.57.0",
-		"storybook": "^11.0.3",
-		"typescript": "^7.0.2",
-		"typescript-eslint": "^8.46.4",
-		"vite": "^8.4.2",
-		"vitest": "^5.1.2"
-	},
-	"resolutions": {
-		"jackspeak": "2.1.1"
-	},
-	"eslintConfig": {
-		"extends": [
-			"plugin:storybook/recommended"
-		]
-	},
-	"packageManager": "yarn@4.19.0"
+  "name": "intro-storybook-react-template",
+  "version": "0.2.0",
+  "description": "Starter template to get up and running quickly with React and Storybook",
+  "author": "Chromatic <https://chromatic.com/>",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chromaui/intro-storybook-react-template"
+  },
+  "bugs": {
+    "url": "https://github.com/chromaui/intro-storybook-react-template/issues"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "init-msw": "msw init public/"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@chromatic-com/storybook": "^5.6.1",
+    "@eslint/js": "^9.39.1",
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/addon-vitest": "^11.0.3",
+    "@storybook/react-vite": "^11.0.3",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@vitest/browser-playwright": "^4.0.16",
+    "@vitest/coverage-v8": "^4.0.16",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint-plugin-storybook": "^11.0.3",
+    "globals": "^16.5.0",
+    "msw": "^2.12.7",
+    "msw-storybook-addon": "^2.0.7",
+    "playwright": "^1.57.0",
+    "storybook": "^11.0.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "resolutions": {
+    "jackspeak": "2.1.1"
+  },
+  "eslintConfig": {
+    "extends": [
+      "plugin:storybook/recommended"
+    ]
+  },
+  "packageManager": "yarn@4.19.0"
 }
